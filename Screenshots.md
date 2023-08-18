@@ -1,1 +1,2 @@
-![image](https://github.com/dvoytik/kompusim/assets/1744801/ca4ccbf6-2afa-4718-a69f-425217dd15ea)
+![image](https://github.com/dvoytik/kompusim/assets/1744801/001734c3-7df8-45ce-9009-660fb9ba53fd)
+
